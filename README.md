@@ -7,7 +7,24 @@ Tested on a [Innova 2.0 unit](https://www.innovaenergie.com/en/products/air-cond
 Also supports [AirLeaf](https://www.innovaenergie.com/en/products/fancoils/airleaf/)
 
 ## Installation
-``` pip install innova_controls```
+
+From PyPI:
+
+```bash
+pip install innova-controls
+```
+
+### For development
+
+This project uses [uv](https://docs.astral.sh/uv/) for dependency management.
+Clone the repository, then:
+
+```bash
+uv sync --all-groups
+```
+
+See [BUILDING.md](BUILDING.md) for the full development, build and release
+instructions.
 
 ## Innova class usage
 See [test_main.py](test_main.py) for some example usage. 
