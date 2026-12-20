@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "innova-controls"
+version = "2.3.0"
+description = "Innova Air Conditioner Control API"
+license = "Apache-2.0"
+readme = "README.md"
+keywords = ["development", "home automation", "library", "innova"]
+authors = [
+    { name = "Daniel Rivard" },
+]
+requires-python = ">=3.9,<4"
+dependencies = [
+    "aiohttp>=3.0.0,<4.0.0",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries",
+    "License :: OSI Approved :: Apache Software License",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/danielrivard/innova-controls/"
+Repository = "https://github.com/danielrivard/innova-controls/"
+"Bug Reports" = "https://github.com/danielrivard/innova-controls/issues"
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+sim = [
+    "flask",
+    "black",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["innova_controls"]
